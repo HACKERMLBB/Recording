@@ -21,6 +21,7 @@ MIXDROP_FOLDER_ID = os.getenv('MIXDROP_FOLDER_ID')
 PORT = int(os.getenv('PORT', 10000))
 
 LINKS = [ "https://www.camsoda.com/kimberly-montiel",
+         "https://www.cam4.com/gelai20",
          
 
 ]
